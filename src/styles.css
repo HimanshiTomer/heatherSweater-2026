@@ -197,7 +197,7 @@ main {
 .tryon .sweater {
   position: relative;
   z-index: 1;
-  margin-top: calc(var(--w) * 0.25);
+  margin-top: calc(var(--w) * 0.36);
 }
 
 .seen .sweater {
@@ -208,13 +208,13 @@ main {
 .face {
   position: absolute;
   top: 0;
-  left: calc(var(--w) * 0.29);
+  left: calc(var(--w) * 0.3);
   z-index: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: calc(var(--w) * 0.42);
-  aspect-ratio: 1;
+  width: calc(var(--w) * 0.4);
+  aspect-ratio: 3 / 4;
   overflow: hidden;
   border: 4px solid var(--mist);
   border-radius: 50%;
@@ -405,6 +405,180 @@ button:focus-visible {
   line-height: 1;
 }
 
+.mail {
+  min-height: auto;
+  padding: 1.5rem 0;
+}
+
+.mail-card {
+  padding: 1rem 1rem;
+  border: 2px dashed var(--mist);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.mail-subject {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.8rem;
+  color: var(--ink);
+  font-size: clamp(1.7rem, 6vw, 2.2rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.mail-chip {
+  padding: 0.05rem 0.6rem;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--mist) 30%, transparent);
+  color: var(--fog);
+  font-family: Caveat, cursive;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.mail-msg {
+  padding: 0.7rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--mist) 45%, transparent);
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.7s ease var(--d, 0s),
+    transform 0.7s ease var(--d, 0s);
+}
+
+.mail-msg.seen {
+  opacity: 1;
+  transform: none;
+}
+
+.mail-head {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.35rem;
+}
+
+.mail-avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  background: hsl(var(--hue) 40% 68%);
+  color: #fff;
+  font-family: Caveat, cursive;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.mail-meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.mail-from {
+  color: var(--ink);
+  font-size: 1.15rem;
+}
+
+.mail-to {
+  color: var(--fog);
+  font-size: 0.95rem;
+}
+
+.mail-link {
+  display: block;
+  margin-bottom: 0.6rem;
+  color: var(--fog);
+  font-size: 1rem;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  word-break: break-all;
+}
+
+.mail-body {
+  color: var(--ink);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.mail-attach {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.7rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid color-mix(in srgb, var(--mist) 55%, transparent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--mist) 14%, transparent);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.mail-yt {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.6rem;
+  height: 1.9rem;
+  border-radius: 6px;
+  background: #e0524f;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.mail-attach-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.mail-attach-title {
+  font-family: Caveat, cursive;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.mail-attach-sub {
+  color: var(--fog);
+  font-size: 0.85rem;
+}
+
+.mail-dots {
+  display: inline-block;
+  margin-top: 0.3rem;
+  padding: 0 0.6rem;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--mist) 28%, transparent);
+  color: var(--fog);
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+
+.mail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid color-mix(in srgb, var(--mist) 45%, transparent);
+}
+
+.mail-actions span {
+  padding: 0.2rem 1.1rem;
+  border: 1px solid var(--mist);
+  border-radius: 999px;
+  color: var(--fog);
+  font-family: Caveat, cursive;
+  font-size: 1.3rem;
+}
+
+
 @keyframes rise {
   from {
     opacity: 0;
@@ -474,7 +648,8 @@ button:focus-visible {
   .sweater,
   .tag,
   .thread,
-  .face {
+  .face,
+  .mail-msg {
     transition: none;
   }
 

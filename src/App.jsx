@@ -1,4 +1,4 @@
-import Story from "./components/Story.jsx";
+import EmailThread from "./components/EmailThread.jsx";
 import Gift from "./components/Gift.jsx";
 import Photobooth from "./components/Photobooth.jsx";
 import SpotifyPlayer from "./components/SpotifyPlayer.jsx";
@@ -19,7 +19,7 @@ export default function App() {
           <h1>{HERO.title}</h1>
           <p className="scroll">{HERO.hint}</p>
         </section>
-        <Story />
+        <EmailThread />
         <Gift />
         <Photobooth />
       </main>

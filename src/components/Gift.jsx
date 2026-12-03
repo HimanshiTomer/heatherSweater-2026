@@ -16,8 +16,7 @@ export default function Gift() {
           {LETTER.map((l, i) => <p key={i}>{l}</p>)}
           <p className="hand">{FROM} ✿</p>
         </div>
-        <button onClick={() => setHug((v) => !v)}>{hug ? "Hug received" : "Tap for a hug"}</button>
-        <div className="hug" aria-live="polite">{hug ? "Sent across every mile. 🤍" : ""}</div>
+        
       </div>
     </section>
   );
