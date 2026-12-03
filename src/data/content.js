@@ -45,7 +45,7 @@ export const CHAPTERS = [
   { label: "Chapter four", lines: ["So here’s to the heart attack email.", "And here’s something warm for you, dum dum."] },
 ];
 
-export const LETTER = ["I can’t be there to hand you a cup of tea, so I’m sending something warm instead. You once scared me half to death with one email, and it somehow became one of my favourite stories. Consider this my very late reply to “Emergency!!!!!”. Wear it on the bad days and the good ones. Whenever you pull it on, remember I’m on your side, however many miles are between us."];
+export const LETTER = ["I can’t be there to hand you a cup of coffee (hot chocolate?), so I’m sending something warm instead. You once scared me half to death with one email, and it somehow became one of my favourite stories. Consider this my very late reply to “Emergency!!!!!”. Wear it on the bad days and the good ones. Whenever you pull it on, remember I’m on your side, however many miles are between us."];
 
 
 const found = import.meta.glob("../assets/photos/*.{jpg,jpeg,png,webp}", {
