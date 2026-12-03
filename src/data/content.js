@@ -1,7 +1,9 @@
 export const FRIEND = "Dear dum dum";
 export const FROM = "Himanshiii";
+export const SPOTIFY_TRACK_ID = "4xqrdfXkTW4T0RauPLv3WA";
 
 export const HERO = {
+  play: "press play first, this one’s for you ♪",
   kicker: "a little story, and a gift",
   title: "Something soft is on its way to you",
   hint: "scroll slowly, there’s a thread to follow",
